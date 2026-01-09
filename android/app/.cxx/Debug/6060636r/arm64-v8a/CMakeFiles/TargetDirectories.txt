@@ -1,0 +1,2 @@
+C:/Users/TRITON 300/Downloads/t/foodie-quest-main/foodie-quest-main/android/app/.cxx/Debug/6060636r/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/TRITON 300/Downloads/t/foodie-quest-main/foodie-quest-main/android/app/.cxx/Debug/6060636r/arm64-v8a/CMakeFiles/rebuild_cache.dir
